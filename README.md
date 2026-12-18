@@ -1,4 +1,4 @@
-# 반도체 8대 공정 실습 (cu Bump 형성 공정)
+# 반도체 8대 공정 실습 (Cu Bump 형성 공정)
 
 서울테크노파크 반도체공정교육실습과정에서 진행한 8대 공정(포토, 식각, 박막 증착, 도금 등) 실습 기록입니다.
 Wafer 위에 Hole mask → Hole etching → PR strip → Seed layer 증착 → Mold mask → Electroplating → Seed layer etching → Dicing 순서로 진행된 Cu 범프(Bump) 형성 공정입니다.
