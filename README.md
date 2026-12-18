@@ -1,7 +1,7 @@
 # 반도체 8대 공정 실습 (TSV/Bump 공정 기반)
 
 서울테크노파크 반도체공정교육실습과정에서 진행한 8대 공정(포토, 식각, 박막 증착, 도금 등) 실습 기록입니다.
-Wafer 위에 Hole mask → Hole etching → PR strip → Seed layer 증착 → Mold mask → Electroplating → Seed layer etching → Dicing 순서로 진행된 TSV(Through Silicon Via)/범프(Bump) 형성 공정입니다.
+Wafer 위에 Hole mask → Hole etching → PR strip → Seed layer 증착 → Mold mask → Electroplating → Seed layer etching → Dicing 순서로 진행된 반도체 8대 공정 실습/범프(Bump) 형성 공정입니다.
 
 > 본 저장소는 교육 목적의 개인 실습 기록이며, 특정 기업/기관의 저작권이 있는 자료나 내부 문서는 포함하지 않았습니다.
 
@@ -9,7 +9,7 @@ Wafer 위에 Hole mask → Hole etching → PR strip → Seed layer 증착 → M
 
 | No. | 공정명 | Process recipe | 조건 | Comment |
 |---|---|---|---|---|
-| 1 | Hole mask 형성 | Oxidation wafer | 4" 웨이퍼, GXR601(4년 3um) | - |
+| 1 | Hole mask 형성 | Oxidation wafer | 4" 웨이퍼, GXR601(3um) | - |
 | | | PR coating | Low spin 500rpm 10sec / High spin 1000rpm 40sec | Spin coater |
 | | | Soft bake | 100℃, 60sec | Hot plate |
 | | | Expose | 4sec (150mJ/cm2) | 38mW/cm2 |
